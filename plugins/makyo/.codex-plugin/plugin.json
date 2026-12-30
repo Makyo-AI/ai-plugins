@@ -1,6 +1,6 @@
 {
   "name": "makyo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat. Makyo runs them; your AI writes them.",
   "author": {
     "name": "Makyo",
