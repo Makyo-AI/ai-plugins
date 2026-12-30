@@ -1,0 +1,14 @@
+{
+  "name": "makyo",
+  "description": "Build and host web apps on Makyo with your own AI",
+  "owner": { "name": "Makyo", "url": "https://makyo.ai" },
+  "plugins": [
+    {
+      "name": "makyo",
+      "displayName": "Makyo",
+      "source": "./plugins/makyo",
+      "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+---
+name: new-app
+description: Builds a new web app on Makyo, with its tables, sign-in, access rules, workflows and pages. Use when the person asks for an app on Makyo, or for a hosted app without a project or a server of their own. Not for code in the project they have open, unless they name Makyo.
+---
+
+# A new app on Makyo
+
+The app is made and kept on Makyo through its tools. Write no file on this computer for it.
+
+1. **Before building**, know who uses the app, what each of them may see and do, and what they do in it on a normal day. Ask only what you cannot decide yourself, three short questions at most, in one message. When the request already says enough, ask nothing and say what you assumed.
+2. **Choose the place.** With several organizations or teams, ask which one. With one, use it.
+3. **Read Makyo's guide first** (`get_guide`, topic `start`) and follow the order it gives. The guide is newer than anything you remember about Makyo, and than this text.
+4. **Build the whole app asked for**, with sample rows that look real, so that no page is empty.
+5. **Try it before you show it.** Open its pages with pictures and look at them, on a computer and on a phone. Press its buttons and forms. Try what must be refused as well as what must work.
+6. **Hand it over** as below.
+
+## Handing it over
+
+Say, in plain words and in the person's language:
+
+- the preview link, and that anyone who has it sees the app that way, so it is for them only;
+- what the app does now;
+- what someone who is not signed in can see;
+- what you could not do or did not try.
+
+Then ask if they want it published. Never publish without a clear yes to that question.
+
+## When something stops you
+
+- **The Makyo tools are missing or ask for a sign-in:** the person signs in once, in their browser. In Claude Code: `/mcp`, then Makyo. In Codex: the MCP servers page of the settings, then Authenticate.
+- **An organization is not in the list:** the person chose which ones you may work in. They change it by connecting again.
+- **A limit of their plan:** say what the answer says, and stop there.
+- **Billing, connected accounts, secret keys, custom domains, deleting an app:** only the person can do it, in Makyo. Tell them where.

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "makyo": {
+      "type": "http",
+      "url": "https://api-dev.makyo.me/mcp"
+    }
+  }
+}
