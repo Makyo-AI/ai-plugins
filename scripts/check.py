@@ -37,7 +37,7 @@ for skill in sorted((PLUGIN / "skills").iterdir()):
 servers = read("plugins/makyo/.mcp.json")["mcpServers"]
 must(list(servers) == ["makyo"] and servers["makyo"]["url"].startswith("https://"), ".mcp.json: one server, over https")
 if "--release" in sys.argv:
-    must(servers["makyo"]["url"] == "https://mcp.makyo.ai/mcp", f"the address is {servers['makyo']['url']}, not the production one")
+    must(servers["makyo"]["url"] == "https://mcp.makyo.me/mcp", f"the address is {servers['makyo']['url']}, not the one people use")
     must("Early version" not in (ROOT / "README.md").read_text(), "the README still says it is an early version")
     must((ROOT / "LICENSE").exists(), "no LICENSE file")
 print("\n".join(bad) or f"ok, version {claude['version']}")
