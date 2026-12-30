@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """check.py [--release]: the two descriptions of the plugin agree, and nothing passes what the directories take.
---release also refuses what customers must not get: our development address, and OWNER/REPO in the README."""
+--release also refuses what customers must not get: our development address, and the README's note that it is an early version."""
 import json, re, struct, sys
 from pathlib import Path
 
@@ -19,7 +19,7 @@ def must(ok, what):
 
 
 claude, codex = read("plugins/makyo/.claude-plugin/plugin.json"), read("plugins/makyo/.codex-plugin/plugin.json")
-for key in ("name", "version", "description", "author", "homepage", "keywords"):
+for key in ("name", "version", "description", "author", "homepage", "repository", "license", "keywords"):
     must(claude.get(key) == codex.get(key), f"{key} is not the same for Claude Code and Codex")
 face = codex["interface"]
 for key, most in {"displayName": 30, "shortDescription": 30, "longDescription": 4000, "developerName": 80}.items():
@@ -38,7 +38,7 @@ servers = read("plugins/makyo/.mcp.json")["mcpServers"]
 must(list(servers) == ["makyo"] and servers["makyo"]["url"].startswith("https://"), ".mcp.json: one server, over https")
 if "--release" in sys.argv:
     must(servers["makyo"]["url"] == "https://mcp.makyo.ai/mcp", f"the address is {servers['makyo']['url']}, not the production one")
-    must("OWNER/REPO" not in (ROOT / "README.md").read_text(), "the README still says OWNER/REPO")
+    must("Early version" not in (ROOT / "README.md").read_text(), "the README still says it is an early version")
     must((ROOT / "LICENSE").exists(), "no LICENSE file")
 print("\n".join(bad) or f"ok, version {claude['version']}")
 sys.exit(bool(bad))

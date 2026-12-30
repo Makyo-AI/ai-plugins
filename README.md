@@ -2,21 +2,23 @@
 
 Describe an app in your chat, and your AI builds it on [Makyo](https://makyo.ai): real tables, sign-in, rules for who sees which data, workflows that run on the server, and hosting. You look at a private preview first. Nothing is published until you say yes.
 
+> **Early version.** It works with Makyo's test server for now: good for trying, not yet for an app your business depends on.
+
 You need a Makyo account. Your AI does the work on your own Claude or ChatGPT plan.
 
 ## Claude Code
 
 ```
-claude plugin marketplace add OWNER/REPO
+claude plugin marketplace add Makyo-AI/ai-plugins
 claude plugin install makyo@makyo
 ```
 
-Start Claude Code, type `/mcp`, choose Makyo and sign in. In the VS Code extension, type `/plugins` and add `OWNER/REPO` on the Marketplaces tab.
+Start Claude Code, type `/mcp`, choose Makyo and sign in. In the VS Code extension, type `/plugins` and add `Makyo-AI/ai-plugins` on the Marketplaces tab.
 
 ## Codex
 
 ```
-codex plugin marketplace add OWNER/REPO
+codex plugin marketplace add Makyo-AI/ai-plugins
 codex plugin add makyo@makyo
 codex mcp login makyo
 ```
@@ -40,4 +42,4 @@ Your browser opens a Makyo page. Tick the organizations your AI may work in, and
 
 It runs no program on your computer and reads none of your files.
 
-[Privacy](https://makyo.ai/privacy) · [Terms](https://makyo.ai/terms)
+[Privacy](https://makyo.ai/privacy) · [Terms](https://makyo.ai/terms) · MIT licence

@@ -3,9 +3,20 @@
   "displayName": "Makyo",
   "version": "0.1.0",
   "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat. Makyo runs them; your AI writes them.",
-  "author": { "name": "Makyo", "url": "https://makyo.ai" },
+  "author": {
+    "name": "Makyo",
+    "url": "https://makyo.ai"
+  },
   "homepage": "https://makyo.ai/connect",
-  "keywords": ["makyo", "web app", "database", "hosting", "backend"],
+  "repository": "https://github.com/Makyo-AI/ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "makyo",
+    "web app",
+    "database",
+    "hosting",
+    "backend"
+  ],
   "icon": "./assets/logo.png",
   "privacyPolicyUrl": "https://makyo.ai/privacy",
   "termsOfServiceUrl": "https://makyo.ai/terms"

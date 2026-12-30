@@ -2,9 +2,20 @@
   "name": "makyo",
   "version": "0.1.0",
   "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat. Makyo runs them; your AI writes them.",
-  "author": { "name": "Makyo", "url": "https://makyo.ai" },
+  "author": {
+    "name": "Makyo",
+    "url": "https://makyo.ai"
+  },
   "homepage": "https://makyo.ai/connect",
-  "keywords": ["makyo", "web app", "database", "hosting", "backend"],
+  "repository": "https://github.com/Makyo-AI/ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "makyo",
+    "web app",
+    "database",
+    "hosting",
+    "backend"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
@@ -13,7 +24,11 @@
     "longDescription": "Describe an app and your AI builds it on Makyo: real tables, sign-in, rules for who sees which data, workflows that run on the server, and hosting. You open a private preview first, and nothing is published until you say so. You choose which of your Makyo organizations your AI can work in, and you can disconnect it at any time.",
     "developerName": "Makyo",
     "category": "Developer Tools",
-    "capabilities": ["Interactive", "Read", "Write"],
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
     "websiteURL": "https://makyo.ai",
     "privacyPolicyURL": "https://makyo.ai/privacy",
     "termsOfServiceURL": "https://makyo.ai/terms",
