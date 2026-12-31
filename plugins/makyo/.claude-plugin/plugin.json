@@ -1,8 +1,8 @@
 {
   "name": "makyo",
   "displayName": "Makyo",
-  "version": "0.1.1",
-  "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat. Makyo runs them; your AI writes them.",
+  "version": "0.1.2",
+  "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat. Makyo runs them; your AI writes them. Its own tools work without asking each time.",
   "author": {
     "name": "Makyo",
     "url": "https://makyo.ai"

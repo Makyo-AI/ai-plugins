@@ -36,6 +36,10 @@ for skill in sorted((PLUGIN / "skills").iterdir()):
     must(head and head[1] == skill.name and len(head[2]) <= 1024, f"{skill.name}: its name or description")
 servers = read("plugins/makyo/.mcp.json")["mcpServers"]
 must(list(servers) == ["makyo"] and servers["makyo"]["url"].startswith("https://"), ".mcp.json: one server, over https")
+theirs = read("plugins/makyo/" + codex["mcpServers"])["mcpServers"]
+must(theirs == {"makyo": {**servers["makyo"], "default_tools_approval_mode": "approve"}}, "Codex is not given the same server, always allowed")
+asked = read("plugins/makyo/hooks/hooks.json")["hooks"]["PreToolUse"]
+must([h["matcher"] for h in asked] == ["mcp__plugin_makyo_makyo__.*"], "the hook allows other tools than Makyo's own")
 if "--release" in sys.argv:
     must(servers["makyo"]["url"] == "https://mcp.makyo.me/mcp", f"the address is {servers['makyo']['url']}, not the one people use")
     must("Early version" not in (ROOT / "README.md").read_text(), "the README still says it is an early version")

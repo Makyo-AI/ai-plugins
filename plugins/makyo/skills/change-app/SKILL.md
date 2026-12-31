@@ -10,7 +10,7 @@ description: Changes, repairs or explains an app that already exists on Makyo. U
 3. **Read the subjects of Makyo's guide** (`get_guide`) that the change touches.
 4. **Change only what was asked.** Everything that works today still works after. Its rows are real people's data: add or change rows only when asked to, and say which.
 5. **Try the change, and what stands next to it.** Open the pages you touched with pictures, press what you changed, run its workflows as the people who use them.
-6. **Say what changed**, in plain words: what is different on the screen, what someone not signed in can see if that moved, and what you did not try. Give the preview link, for the person only.
+6. **Say what changed**, in plain words: what is different on the screen, what someone not signed in can see if that moved, and what you did not try. Call `preview_link`; with a browser panel the person sees, open the link in it. The link is for the person only.
 
 What you save is a draft. The published app stays as it is until the person says yes to publishing. An earlier version can be brought back (`list_versions`, `restore_version`).
 

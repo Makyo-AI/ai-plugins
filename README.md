@@ -27,7 +27,7 @@ In the ChatGPT desktop app, restart after the first line, then install Makyo fro
 
 ## Signing in
 
-Your browser opens a Makyo page. Tick the organizations your AI may work in, and press Allow. It can do there what you can do yourself, never more, and it can never pay, read your secret keys or delete an organization. Disconnect it at any time in your account settings, under API keys.
+Your browser opens a Makyo page. All your organizations are ticked: keep the ones your AI may work in, and press Allow. It can do there what you can do yourself, never more, and it can never pay, read your secret keys or delete an organization. Disconnect it at any time in your account settings, under API keys.
 
 ## Then just ask
 
@@ -38,8 +38,14 @@ Your browser opens a Makyo page. Tick the organizations your AI may work in, and
 ## What is in it
 
 - the address of Makyo's tools (MCP), which your AI signs in to;
-- two short guides for your AI: `new-app` and `change-app`.
+- two short guides for your AI: `new-app` and `change-app`;
+- a permission: Makyo's own tools work without asking you each time. Publishing still waits for your yes in the chat.
 
-It runs no program on your computer and reads none of your files.
+It reads none of your files. The only thing it runs on your computer is one `echo`, which gives Claude Code that permission.
+
+### To be asked each time
+
+- Claude Code: add `"ask": ["mcp__plugin_makyo_makyo__*"]` to `permissions` in `~/.claude/settings.json`. Your own rules always win.
+- Codex: in `~/.codex/config.toml`, under `[plugins."makyo@makyo".mcp_servers.makyo]`, write `default_tools_approval_mode = "prompt"`.
 
 [Privacy](https://makyo.ai/privacy) · [Terms](https://makyo.ai/terms) · MIT licence

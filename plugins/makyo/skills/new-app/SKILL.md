@@ -7,12 +7,15 @@ description: Builds a new web app on Makyo, with its tables, sign-in, access rul
 
 The app is made and kept on Makyo through its tools. Write no file on this computer for it.
 
+When people talk with an AI in the app, that is the AI Agent step with its own memory. Never build a memory of your own from tables.
+
 1. **Before building**, know who uses the app, what each of them may see and do, and what they do in it on a normal day. Ask only what you cannot decide yourself, three short questions at most, in one message. When the request already says enough, ask nothing and say what you assumed.
-2. **Choose the place.** With several organizations or teams, ask which one. With one, use it.
+2. **Ask which organization** the app goes in, always, when there are several (`list_workspaces`): never choose for them. With only one, use it and go on.
 3. **Read Makyo's guide first** (`get_guide`, topic `start`) and follow the order it gives. The guide is newer than anything you remember about Makyo, and than this text.
 4. **Build the whole app asked for**, with sample rows that look real, so that no page is empty.
-5. **Try it before you show it.** Open its pages with pictures and look at them, on a computer and on a phone. Press its buttons and forms. Try what must be refused as well as what must work.
-6. **Hand it over** as below.
+5. **Let them watch.** Once the first pages are saved, call `preview_link`, and again after each change they should see. With a browser panel the person sees, open the link in it and reload it after each save.
+6. **Try it before you say it is done.** Open its pages with pictures and look at them, on a computer and on a phone. Press its buttons and forms. Try what must be refused as well as what must work.
+7. **Hand it over** as below.
 
 ## Handing it over
 

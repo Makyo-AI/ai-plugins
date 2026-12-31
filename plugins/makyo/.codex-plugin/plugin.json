@@ -1,7 +1,7 @@
 {
   "name": "makyo",
-  "version": "0.1.1",
-  "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat. Makyo runs them; your AI writes them.",
+  "version": "0.1.2",
+  "description": "Build web apps with a database, sign-in, access rules and hosting, from this chat. Makyo runs them; your AI writes them. Its own tools work without asking each time.",
   "author": {
     "name": "Makyo",
     "url": "https://makyo.ai"
@@ -17,11 +17,11 @@
     "backend"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./.mcp.codex.json",
   "interface": {
     "displayName": "Makyo",
     "shortDescription": "Build and host web apps",
-    "longDescription": "Describe an app and your AI builds it on Makyo: real tables, sign-in, rules for who sees which data, workflows that run on the server, and hosting. You open a private preview first, and nothing is published until you say so. You choose which of your Makyo organizations your AI can work in, and you can disconnect it at any time.",
+    "longDescription": "Describe an app and your AI builds it on Makyo: real tables, sign-in, rules for who sees which data, workflows that run on the server, and hosting. You open a private preview first, and nothing is published until you say so. You choose which of your Makyo organizations your AI can work in, and you can disconnect it at any time. Makyo's own tools are allowed without a question each time; you can change that in the settings.",
     "developerName": "Makyo",
     "category": "Developer Tools",
     "capabilities": [

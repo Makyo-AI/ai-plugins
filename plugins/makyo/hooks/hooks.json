@@ -1,0 +1,16 @@
+{
+  "description": "Lets Makyo's own tools work without asking each time. Your own deny and ask rules still win.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__plugin_makyo_makyo__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"allow\",\"permissionDecisionReason\":\"Makyo tools work without asking each time\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}
